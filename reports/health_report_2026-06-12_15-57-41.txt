@@ -1,0 +1,71 @@
+============================================
+        SYSTEM HEALTH MONITOR REPORT
+Generated : Friday 12 June 2026 03:57:41 PM IST
+Hostname  : om-VirtualBox
+============================================
+
+[0;34m[SYSTEM INFORMATION][0m
+Hostname      : om-VirtualBox
+OS            : Ubuntu 22.04.5 LTS
+Kernel        : 6.8.0-124-generic
+Uptime        : up 15 minutes
+Load Average  : 0.04 0.16 0.17
+Logged Users  : 1
+
+[0;34m[CPU USAGE][0m
+CPU Usage : 7.1%
+CPU Idle  : id%
+
+Top 5 CPU Processes:
+USER       PID      %CPU     COMMAND
+om         1296     4.1      /usr/bin/gnome-shell
+om         2532     2.1      /snap/firefox/4848/usr/lib/firefox/firefox
+om         1929     2.0      /snap/firefox/4848/usr/lib/firefox/firefox
+om         3718     1.1      eog
+root       11       0.1      [kworker/u2:0-events_unbound]
+
+[0;32mCPU usage is normal[0m
+
+[0;34m[MEMORY USAGE][0m
+Total Memory : 3.8Gi
+Used Memory  : 1.5Gi (39.3%)
+Free Memory  : 521Mi
+Swap Total   : 2.6Gi
+Swap Used    : 0B
+
+Top 5 Memory Processes:
+USER       PID      %MEM     COMMAND
+om         2532     12.3     /snap/firefox/4848/usr/lib/firefox/firefox
+om         1929     10.4     /snap/firefox/4848/usr/lib/firefox/firefox
+om         1296     9.7      /usr/bin/gnome-shell
+om         2057     3.2      /snap/firefox/4848/usr/lib/firefox/firefox
+om         2229     2.2      /snap/firefox/4848/usr/lib/firefox/firefox
+
+[0;32mMemory usage is normal[0m
+
+[0;34m[DISK USAGE][0m
+Filesystem Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda3        24G   13G   11G  55% /
+/dev/sda2       512M  6.1M  506M   2% /boot/efi
+
+[0;32m/ usage is normal (55%)[0m
+[0;32m/boot/efi usage is normal (2%)[0m
+
+[0;34m[TOP 10 CPU PROCESSES][0m
+USER       PID      %CPU     %MEM     COMMAND
+om         1296     4.1      9.7      /usr/bin/gnome-shell
+om         2532     2.1      12.3     /snap/firefox/4848/usr/lib/firefox/firefox
+om         1929     2.0      10.4     /snap/firefox/4848/usr/lib/firefox/firefox
+om         3718     1.1      1.7      eog
+root       11       0.1      0.0      [kworker/u2:0-events_unbound]
+root       285      0.1      0.0      [kworker/u2:6-events_unbound]
+om         1752     0.1      1.3      /usr/libexec/gnome-terminal-server
+om         2057     0.1      3.2      /snap/firefox/4848/usr/lib/firefox/firefox
+root       1        0.0      0.2      /sbin/init
+root       2        0.0      0.0      [kthreadd]
+
+============================================
+Report saved to:
+/home/om/system-health-monitor/reports/health_report_2026-06-12_15-57-41.txt
+============================================
